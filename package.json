@@ -1,0 +1,19 @@
+{
+  "name": "geo-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Aplicação de exploração de trilhas de aprendizagem com desafios, certificados fictícios e servidor MCP.",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test",
+    "mcp": "node src/mcp/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.5.0",
+    "zod": "^4.1.13"
+  }
+}

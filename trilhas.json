@@ -1,0 +1,159 @@
+{
+  "trilhas": [
+    {
+      "id": "javascript",
+      "tecnologia": "JavaScript",
+      "descricao": "Aprenda a construir experiências interativas para a web e a desenvolver aplicações com JavaScript.",
+      "niveis": {
+        "iniciante": {
+          "objetivo": "Conhecer os fundamentos da linguagem e escrever os primeiros programas.",
+          "modulos": [
+            "Introdução à programação e configuração do ambiente",
+            "Variáveis, tipos de dados e operadores",
+            "Condicionais, laços de repetição e funções"
+          ]
+        },
+        "intermediario": {
+          "objetivo": "Organizar aplicações e trabalhar com estruturas de dados e recursos modernos da linguagem.",
+          "modulos": [
+            "Arrays, objetos e métodos de manipulação",
+            "Módulos, escopo e tratamento de erros",
+            "Programação assíncrona com Promises e async/await"
+          ]
+        },
+        "avancado": {
+          "objetivo": "Aprofundar a arquitetura, a qualidade e o desempenho de aplicações JavaScript.",
+          "modulos": [
+            "Padrões de projeto e princípios de arquitetura",
+            "Testes automatizados e depuração avançada",
+            "Desempenho, segurança e otimização de aplicações"
+          ]
+        }
+      }
+    },
+    {
+      "id": "python",
+      "tecnologia": "Python",
+      "descricao": "Desenvolva sua lógica de programação e automatize tarefas usando Python.",
+      "niveis": {
+        "iniciante": {
+          "objetivo": "Aprender a sintaxe básica e desenvolver pequenos programas.",
+          "modulos": [
+            "Instalação, interpretação e primeiro programa",
+            "Variáveis, tipos, operadores e entrada de dados",
+            "Condicionais, laços e funções"
+          ]
+        },
+        "intermediario": {
+          "objetivo": "Criar programas organizados, reutilizáveis e capazes de manipular dados.",
+          "modulos": [
+            "Listas, tuplas, conjuntos e dicionários",
+            "Arquivos, exceções e compreensão de coleções",
+            "Orientação a objetos e organização em módulos"
+          ]
+        },
+        "avancado": {
+          "objetivo": "Aplicar recursos avançados para construir soluções confiáveis e escaláveis.",
+          "modulos": [
+            "Decorators, generators e context managers",
+            "Testes, tipagem e qualidade de código",
+            "Concorrência, desempenho e integração de serviços"
+          ]
+        }
+      }
+    },
+    {
+      "id": "nodejs",
+      "tecnologia": "Node.js",
+      "descricao": "Explore o desenvolvimento de aplicações e serviços no lado do servidor com Node.js.",
+      "niveis": {
+        "iniciante": {
+          "objetivo": "Entender o ambiente Node.js e executar programas fora do navegador.",
+          "modulos": [
+            "Instalação do Node.js e uso do npm",
+            "Módulos, objetos globais e sistema de arquivos",
+            "Criação de um servidor HTTP básico"
+          ]
+        },
+        "intermediario": {
+          "objetivo": "Construir APIs organizadas e trabalhar com operações assíncronas.",
+          "modulos": [
+            "Rotas, parâmetros e respostas HTTP",
+            "APIs REST e validação de dados",
+            "Middlewares, variáveis de ambiente e persistência"
+          ]
+        },
+        "avancado": {
+          "objetivo": "Projetar serviços robustos, testáveis e preparados para produção.",
+          "modulos": [
+            "Arquitetura em camadas e injeção de dependências",
+            "Segurança, observabilidade e tratamento de falhas",
+            "Testes de integração, escalabilidade e desempenho"
+          ]
+        }
+      }
+    },
+    {
+      "id": "react",
+      "tecnologia": "React",
+      "descricao": "Construa interfaces reutilizáveis e aplicações web com componentes React.",
+      "niveis": {
+        "iniciante": {
+          "objetivo": "Compreender componentes e criar interfaces simples.",
+          "modulos": [
+            "Fundamentos do React e criação de projeto",
+            "JSX, componentes e propriedades (props)",
+            "Renderização de listas e eventos"
+          ]
+        },
+        "intermediario": {
+          "objetivo": "Gerenciar estado e efeitos para desenvolver interfaces dinâmicas.",
+          "modulos": [
+            "useState e formulários controlados",
+            "useEffect e integração com APIs",
+            "Composição, Context API e componentes reutilizáveis"
+          ]
+        },
+        "avancado": {
+          "objetivo": "Melhorar arquitetura, desempenho e manutenção de aplicações React.",
+          "modulos": [
+            "Hooks personalizados e gerenciamento de estado",
+            "Memoização, renderização e otimização",
+            "Testes de componentes e padrões de arquitetura"
+          ]
+        }
+      }
+    },
+    {
+      "id": "sql",
+      "tecnologia": "SQL",
+      "descricao": "Aprenda a consultar, relacionar e analisar dados armazenados em bancos relacionais.",
+      "niveis": {
+        "iniciante": {
+          "objetivo": "Consultar dados e compreender a estrutura de bancos relacionais.",
+          "modulos": [
+            "Conceitos de tabelas, linhas, colunas e chaves",
+            "SELECT, WHERE, ORDER BY e LIMIT",
+            "INSERT, UPDATE e DELETE"
+          ]
+        },
+        "intermediario": {
+          "objetivo": "Combinar tabelas e produzir consultas mais completas.",
+          "modulos": [
+            "JOINs e relacionamentos entre tabelas",
+            "Funções de agregação, GROUP BY e HAVING",
+            "Subconsultas e expressões CASE"
+          ]
+        },
+        "avancado": {
+          "objetivo": "Escrever consultas analíticas e compreender desempenho e integridade.",
+          "modulos": [
+            "CTEs e funções de janela",
+            "Índices, planos de execução e otimização",
+            "Transações, integridade e modelagem de dados"
+          ]
+        }
+      }
+    }
+  ]
+}
